@@ -1,0 +1,63 @@
+/* ==========================================================================
+   911 CARRERA RS 2.7 (1973) — EDITORIAL DESIGN TOKENS
+   ========================================================================== */
+
+:root {
+  /* Palette */
+  --bg-obsidian: #0a0a0c;
+  --bg-charcoal: #111216;
+  --bg-elevated: #17191e;
+  --bg-cream: #f2ede4;
+  --bg-cream-muted: #e6dfd3;
+
+  --ink-light: #f2ede4;
+  --ink-light-muted: rgba(242, 237, 228, 0.66);
+  --ink-light-faint: rgba(242, 237, 228, 0.36);
+
+  --ink-dark: #111113;
+  --ink-dark-muted: rgba(17, 17, 19, 0.68);
+  --ink-dark-faint: rgba(17, 17, 19, 0.38);
+
+  --silver: #c8ccd2;
+  --silver-dim: #8a909a;
+  --racing-red: #c41e24;
+  --racing-red-glow: rgba(196, 30, 36, 0.38);
+
+  --rule-light: rgba(242, 237, 228, 0.14);
+  --rule-dark: rgba(17, 17, 19, 0.14);
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', 'Playfair Display', 'Didot', 'Bodoni MT', Georgia, serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', 'SF Mono', 'Consolas', monospace;
+
+  /* Fluid Type Scale */
+  --text-hero: clamp(3.25rem, 8.8vw, 8.75rem);
+  --text-display: clamp(2.75rem, 7.2vw, 7.25rem);
+  --text-h2: clamp(2.1rem, 4.4vw, 4.4rem);
+  --text-h3: clamp(1.35rem, 2.2vw, 2.1rem);
+  --text-lead: clamp(1.05rem, 1.35vw, 1.32rem);
+  --text-body: clamp(0.95rem, 1.05vw, 1.05rem);
+  --text-meta: 0.72rem;
+
+  /* Layout & Spacing */
+  --container-max: 1440px;
+  --gutter: clamp(1.25rem, 4vw, 4rem);
+  --section-pad: clamp(4.5rem, 9vw, 9.5rem);
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 240ms;
+  --dur-med: 520ms;
+  --dur-slow: 900ms;
+
+  /* Z-index layers */
+  --z-base: 1;
+  --z-overlay: 10;
+  --z-nav: 50;
+  --z-drawer: 80;
+  --z-lightbox: 100;
+  --z-cursor: 120;
+  --z-grain: 130;
+}

@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>911 — An Icon in Motion | 1973 Porsche 911 Carrera RS 2.7</title>
+  <meta
+    name="description"
+    content="An independent interactive editorial exhibition celebrating the 1973 Porsche 911 Carrera RS 2.7 — its homologation legacy, engineering, and timeless form."
+  />
+
+  <!-- Editorial Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <!-- Film Grain & Scroll Progress -->
+  <div class="film-grain" aria-hidden="true"></div>
+  <div class="scroll-progress-line" aria-hidden="true"></div>
+
+  <!-- Precision Desktop Cursor -->
+  <div class="custom-cursor" aria-hidden="true">
+    <div class="cursor-ring">
+      <span class="cursor-label">VIEW</span>
+    </div>
+    <div class="cursor-dot"></div>
+  </div>
+
+  <!-- Minimalist Navigation -->
+  <header class="site-nav" role="banner">
+    <a href="#hero" class="nav-brand" data-cursor="TOP" aria-label="911 Carrera RS 2.7 Home">
+      <span class="nav-brand-dot" aria-hidden="true"></span>
+      <span class="nav-brand-text">911 Carrera RS 2.7 // 1973</span>
+    </a>
+
+    <div class="nav-timecode" aria-live="polite">
+      <span>MONOGRAPH</span>
+      <span class="nav-timecode-sep" aria-hidden="true"></span>
+      <span id="nav-timecode-label">01 / OPENING</span>
+    </div>
+
+    <nav aria-label="Primary chapters">
+      <ul class="nav-links">
+        <li><a href="#legacy">Legacy</a></li>
+        <li><a href="#design">Design</a></li>
+        <li><a href="#engineering">Engineering</a></li>
+        <li><a href="#gallery">Exhibition</a></li>
+        <li><a href="#specifications">Specs</a></li>
+      </ul>
+    </nav>
+
+    <button
+      type="button"
+      id="nav-menu-btn"
+      class="nav-menu-btn"
+      aria-controls="mobile-drawer"
+      aria-expanded="false"
+    >
+      Index
+    </button>
+  </header>
+
+  <!-- Mobile Full-Screen Chapter Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true" role="dialog" aria-label="Site chapters">
+    <button type="button" id="mobile-drawer-close" class="mobile-drawer-close">Close</button>
+    <ul class="mobile-drawer-list">
+      <li><a href="#hero"><span class="mobile-drawer-num">01</span>Opening</a></li>
+      <li><a href="#sequence"><span class="mobile-drawer-num">02</span>Motion Film</a></li>
+      <li><a href="#legacy"><span class="mobile-drawer-num">03</span>The Legacy</a></li>
+      <li><a href="#design"><span class="mobile-drawer-num">04</span>Blueprint</a></li>
+      <li><a href="#engineering"><span class="mobile-drawer-num">05</span>Flat-Six 2.7</a></li>
+      <li><a href="#gallery"><span class="mobile-drawer-num">06</span>Exhibition</a></li>
+      <li><a href="#specifications"><span class="mobile-drawer-num">07</span>Telemetry</a></li>
+      <li><a href="#finale"><span class="mobile-drawer-num">08</span>Timeless</a></li>
+    </ul>
+    <div class="mobile-drawer-meta">
+      Independent Digital Design Concept · 1973 Porsche 911 Carrera RS 2.7 · Not Affiliated with Porsche AG
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- ====================================================================
+         1. HERO — THE FIRST IMPRESSION
+         ==================================================================== -->
+    <section id="hero" class="hero" aria-label="Introduction">
+      <div class="hero-curtain" aria-hidden="true"></div>
+      <div class="hero-light-beam" aria-hidden="true"></div>
+
+      <div class="hero-media">
+        <img
+          src="assets/images/hero-rs.jpg"
+          alt="1973 Porsche 911 Carrera RS 2.7 in Silver Metallic with Racing Red script inside a dark cinematic studio"
+          fetchpriority="high"
+        />
+        <div class="hero-vignette" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero-content">
+        <p class="eyebrow hero-label">The Original Homologation Legend</p>
+        <h1 class="hero-headline">
+          <span class="mask-line"><span class="mask-line-inner">An Icon.</span></span>
+          <span class="mask-line"><span class="mask-line-inner italic-accent">Never Idle.</span></span>
+        </h1>
+      </div>
+
+      <div class="hero-bottom">
+        <div class="hero-supporting-wrap">
+          <p class="hero-supporting">1973 Porsche 911 Carrera RS 2.7</p>
+          <p class="hero-chassis-note">Type 911/83 · 2,687 cc Air-Cooled Flat-Six · Independent Portfolio Concept</p>
+        </div>
+
+        <a href="#sequence" class="scroll-indicator" data-cursor="DIRECT">
+          <span>Scroll to Direct</span>
+          <span class="scroll-line" aria-hidden="true">
+            <span class="scroll-line-pulse"></span>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         2. PINNED VEHICLE EXPERIENCE — ADVANCED SCROLL STORYTELLING
+         ==================================================================== -->
+    <section id="sequence" class="cinema-sequence" aria-label="Interactive motion sequence">
+      <!-- Desktop Pinned Film Stage -->
+      <div class="cinema-stage cinema-stage-desktop">
+        <div class="cinema-bg-tint" aria-hidden="true"></div>
+
+        <!-- Layered Vehicle Camera Perspectives -->
+        <div class="cinema-frames">
+          <div class="cinema-frame" data-act="0">
+            <img src="assets/images/hero-rs.jpg" alt="Front three-quarter view of 1973 Carrera RS 2.7" />
+          </div>
+          <div class="cinema-frame" data-act="1">
+            <img src="assets/images/rs-profile-studio.jpg" alt="Side profile of 1973 Carrera RS 2.7 showing sloping roofline and Fuchs wheels" />
+          </div>
+          <div class="cinema-frame" data-act="2">
+            <img src="assets/images/rs-rear3q-studio.jpg" alt="Rear three-quarter view showing flared wheel arches and ducktail spoiler" />
+          </div>
+          <div class="cinema-frame" data-act="3">
+            <img src="assets/images/rs-closing-rear.jpg" alt="Symmetrical rear view of 1973 Carrera RS 2.7 with ducktail silhouette" />
+          </div>
+        </div>
+
+        <!-- Top Telemetry HUD -->
+        <div class="cinema-hud-top">
+          <span class="cinema-reel-label">Reel 01 // Pinned Studio Sequence</span>
+          <div class="cinema-act-dots" aria-hidden="true">
+            <span class="cinema-act-pill is-active">I. Origins</span>
+            <span class="cinema-act-pill">II. Mass</span>
+            <span class="cinema-act-pill">III. Stance</span>
+            <span class="cinema-act-pill">IV. Aero</span>
+          </div>
+        </div>
+
+        <!-- Oversized Editorial Act Copy -->
+        <div class="cinema-acts-overlay">
+          <div class="cinema-act-copy is-initial">
+            <p class="cinema-act-kicker">Act I / Homologation Mandate</p>
+            <h2 class="cinema-act-word">Born For<br />Group 4.</h2>
+            <p class="cinema-act-desc">
+              Conceived in Stuttgart to qualify the 911 for international GT racing, the Carrera RS 2.7 stripped away excess until only mechanical intent remained.
+            </p>
+          </div>
+
+          <div class="cinema-act-copy">
+            <p class="cinema-act-kicker">Act II / Mass Reduction</p>
+            <h2 class="cinema-act-word">Lightweight.</h2>
+            <p class="cinema-act-desc">
+              Thin-gauge 0.8 mm sheet steel, Glaverbel thin window glass, and fiberglass bodywork pared M471 Sport curb weight down to roughly 960–975 kg.
+            </p>
+          </div>
+
+          <div class="cinema-act-copy">
+            <p class="cinema-act-kicker">Act III / Rear-Engine Balance</p>
+            <h2 class="cinema-act-word">Purpose<br />Built.</h2>
+            <p class="cinema-act-desc">
+              Rear arches widened by 50 mm housed forged 7J×15 Otto Fuchs alloys and 215/60 VR15 rubber, anchoring 210 DIN PS to the tarmac.
+            </p>
+          </div>
+
+          <div class="cinema-act-copy">
+            <p class="cinema-act-kicker">Act IV / Wind-Tunnel Innovation</p>
+            <h2 class="cinema-act-word">Timeless.</h2>
+            <p class="cinema-act-desc">
+              The fiberglass Entenbürzel—history’s first fixed production rear spoiler—tamed rear lift at 245 km/h and carved an eternal silhouette.
+            </p>
+          </div>
+        </div>
+
+        <!-- Bottom Dynamic Annotations & Scrub Bar -->
+        <div class="cinema-hud-bottom">
+          <div id="cinema-annotations" class="cinema-annotations"></div>
+          <div class="cinema-scrubber" aria-hidden="true">
+            <span class="cinema-anno-key">Sequence Progress</span>
+            <div class="cinema-scrubber-track">
+              <div class="cinema-scrubber-fill"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Dedicated Composition (No Cramped Pinning) -->
+      <div class="cinema-mobile-cards">
+        <div class="eyebrow">Motion Study — Four Perspectives</div>
+
+        <article class="cinema-mobile-card">
+          <div class="cinema-mobile-card-media">
+            <img src="assets/images/hero-rs.jpg" alt="Front three-quarter view of 1973 Carrera RS 2.7" loading="lazy" />
+          </div>
+          <span class="cinema-act-kicker">Act I / Homologation Mandate</span>
+          <h3>Born For Group 4.</h3>
+          <p>Conceived to homologate 500 road cars for FIA Group 4 competition, the 1973 Carrera RS 2.7 distilled the early 911 into pure motorsport clarity.</p>
+          <div class="cinema-mobile-specs">
+            <div class="cinema-anno-item"><span class="cinema-anno-key">Debut</span><span class="cinema-anno-val">Paris, Oct 5, 1972</span></div>
+            <div class="cinema-anno-item"><span class="cinema-anno-key">Total Built</span><span class="cinema-anno-val">1,580 Units</span></div>
+          </div>
+        </article>
+
+        <article class="cinema-mobile-card">
+          <div class="cinema-mobile-card-media">
+            <img src="assets/images/rs-profile-studio.jpg" alt="Side profile of 1973 Carrera RS 2.7" loading="lazy" />
+          </div>
+          <span class="cinema-act-kicker">Act II / Mass Reduction</span>
+          <h3>Lightweight.</h3>
+          <p>0.8 mm thin-gauge steel panels, Glaverbel glass, and fiberglass bumpers pared M471 Sport weight down to 960–975 kg.</p>
+          <div class="cinema-mobile-specs">
+            <div class="cinema-anno-item"><span class="cinema-anno-key">Steel Gauge</span><span class="cinema-anno-val">0.8 mm Thin</span></div>
+            <div class="cinema-anno-item"><span class="cinema-anno-key">M471 Weight</span><span class="cinema-anno-val">960–975 kg</span></div>
+          </div>
+        </article>
+
+        <article class="cinema-mobile-card">
+          <div class="cinema-mobile-card-media">
+            <img src="assets/images/rs-rear3q-studio.jpg" alt="Rear three-quarter view of 1973 Carrera RS 2.7" loading="lazy" />
+          </div>
+          <span class="cinema-act-kicker">Act III / Rear-Engine Balance</span>
+          <h3>Purpose Built.</h3>
+          <p>Hand-flared +50 mm rear quarter panels accommodated staggered forged 6J and 7J × 15 Fuchs alloy wheels.</p>
+          <div class="cinema-mobile-specs">
+            <div class="cinema-anno-item"><span class="cinema-anno-key">Rear Flare</span><span class="cinema-anno-val">+50 mm Wide</span></div>
+            <div class="cinema-anno-item"><span class="cinema-anno-key">Power (DIN)</span><span class="cinema-anno-val">210 PS @ 6,300</span></div>
+          </div>
+        </article>
+
+        <article class="cinema-mobile-card">
+          <div class="cinema-mobile-card-media">
+            <img src="assets/images/rs-closing-rear.jpg" alt="Rear view of 1973 Carrera RS 2.7 ducktail" loading="lazy" />
+          </div>
+          <span class="cinema-act-kicker">Act IV / Wind-Tunnel Innovation</span>
+          <h3>Timeless.</h3>
+          <p>History’s first production fixed rear spoiler eliminated rear-axle lift at 245 km/h without sacrificing clean F-body lines.</p>
+          <div class="cinema-mobile-specs">
+            <div class="cinema-anno-item"><span class="cinema-anno-key">Top Speed</span><span class="cinema-anno-val">245 km/h (152 mph)</span></div>
+            <div class="cinema-anno-item"><span class="cinema-anno-key">Gearbox</span><span class="cinema-anno-val">Type 915 5-Speed</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         3. THE LEGACY — WARM CREAM EDITORIAL
+         ==================================================================== -->
+    <section id="legacy" class="legacy" aria-label="Historical Legacy">
+      <div class="container">
+        <div class="legacy-header">
+          <div class="legacy-meta" data-reveal="fade">
+            <span class="eyebrow">Chapter 03 // Stuttgart Archive</span>
+            <p>October 5, 1972 — Paris Motor Show<br />FIA Group 4 &amp; Group 3 Homologation</p>
+          </div>
+          <h2 class="legacy-title" data-reveal="mask">
+            <span class="mask-line"><span class="mask-line-inner">The Beginning</span></span>
+            <span class="mask-line"><span class="mask-line-inner">Of A Legend.</span></span>
+          </h2>
+        </div>
+
+        <div class="legacy-story-grid">
+          <article class="legacy-chapter" data-reveal="fade">
+            <span class="legacy-chapter-num">01 / EARLY 911 LINEAGE</span>
+            <h3>Pure Silhouette</h3>
+            <p>
+              Introduced in the mid-1960s from Ferdinand Alexander Porsche’s clean fastback drawings, the early long-hood 911 established a rear-engined blueprint defined by mechanical honesty and compact proportions.
+            </p>
+          </article>
+
+          <article class="legacy-chapter" data-reveal="fade">
+            <span class="legacy-chapter-num">02 / MOTORSPORT ORIGINS</span>
+            <h3>Five Hundred To Race</h3>
+            <p>
+              Unveiled at the 1972 Paris Motor Show as a 500-unit FIA Group 4 homologation special, the Carrera RS 2.7 sold out within days—prompting Porsche to build 1,580 units and qualify for Group 3 as well.
+            </p>
+          </article>
+
+          <article class="legacy-chapter" data-reveal="fade">
+            <span class="legacy-chapter-num">03 / LIGHTWEIGHT CRAFT</span>
+            <h3>Every Gram Audited</h3>
+            <p>
+              In Sport Lightweight (M471) trim, Porsche fitted 0.8 mm thin-gauge sheet steel, Glaverbel thin window glass, fiberglass bumpers, and stripped insulation—bringing unladen weight to roughly 960–975 kg.
+            </p>
+          </article>
+
+          <article class="legacy-chapter" data-reveal="fade">
+            <span class="legacy-chapter-num">04 / THE DUCKTAIL</span>
+            <h3>Aerodynamic Turning Point</h3>
+            <p>
+              Honed in wind-tunnel testing, the fiberglass Entenbürzel (“ducktail”) became the first fixed rear spoiler on a production road car—eliminating high-speed rear lift and defining every RS model that followed.
+            </p>
+          </article>
+        </div>
+
+        <div class="legacy-facts-strip" data-reveal="fade">
+          <div class="legacy-fact">
+            <span class="legacy-fact-num">1,580</span>
+            <span class="legacy-fact-label">Total Units Produced (500 Target)</span>
+          </div>
+          <div class="legacy-fact">
+            <span class="legacy-fact-num">~200 / 1,308</span>
+            <span class="legacy-fact-label">M471 Sport Lightweight vs. M472 Touring</span>
+          </div>
+          <div class="legacy-fact">
+            <span class="legacy-fact-num">Oct 1972</span>
+            <span class="legacy-fact-label">Debut at Porte de Versailles, Paris</span>
+          </div>
+        </div>
+
+        <figure class="legacy-photograph" data-reveal="fade">
+          <div class="legacy-photo-frame">
+            <img
+              src="assets/images/legacy-rs.jpg"
+              alt="1973 Porsche 911 Carrera RS 2.7 Lightweight in Grand Prix White with Guards Red Carrera script and red Fuchs wheels"
+              loading="lazy"
+            />
+          </div>
+          <figcaption class="legacy-photo-caption">
+            <span>Plate I — 1973 Porsche 911 Carrera RS 2.7 Lightweight (Grand Prix White / Guards Red)</span>
+            <span>Archival Field Photograph · Verified Authentic F-Body Homologation</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4. THE DESIGN — INTERACTIVE BLUEPRINT HOTSPOTS
+         ==================================================================== -->
+    <section id="design" class="design-blueprint" aria-label="Design Blueprint">
+      <div class="blueprint-grid-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="blueprint-header">
+          <div>
+            <span class="eyebrow">Chapter 04 // Structural Study</span>
+            <h2 class="blueprint-title" data-reveal="mask">
+              <span class="mask-line"><span class="mask-line-inner">Every Line Has</span></span>
+              <span class="mask-line"><span class="mask-line-inner">A Purpose.</span></span>
+            </h2>
+          </div>
+          <p class="blueprint-hint">
+            Select any architectural marker on the chassis to trace its engineering rationale.
+          </p>
+        </div>
+
+        <div class="blueprint-stage">
+          <div class="blueprint-canvas">
+            <img
+              src="assets/images/rs-profile-studio.jpg"
+              alt="Side elevation blueprint of 1973 Porsche 911 Carrera RS 2.7 with interactive engineering hotspots"
+              loading="lazy"
+            />
+            <svg
+              id="blueprint-svg"
+              class="blueprint-svg"
+              viewBox="0 0 160 90"
+              preserveAspectRatio="xMidYMid meet"
+              aria-hidden="true"
+            ></svg>
+            <div id="blueprint-pins"></div>
+          </div>
+
+          <aside class="blueprint-readout" aria-live="polite">
+            <div id="blueprint-tabs" class="blueprint-selector-list" role="tablist" aria-label="Design elements"></div>
+
+            <div>
+              <p id="bp-code" class="blueprint-detail-code"></p>
+              <h3 id="bp-title" class="blueprint-detail-title"></h3>
+            </div>
+
+            <p id="bp-body" class="blueprint-detail-body"></p>
+
+            <div id="bp-metrics" class="blueprint-detail-metrics"></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         5. ENGINEERING EXPERIENCE — AIR-COOLED FLAT-SIX
+         ==================================================================== -->
+    <section id="engineering" class="engineering" aria-label="Powertrain Engineering">
+      <div class="container">
+        <div class="engineering-hero">
+          <div>
+            <span class="eyebrow">Chapter 05 // Type 911/83 Powertrain</span>
+            <h2 class="engineering-title" data-reveal="mask">
+              <span class="mask-line"><span class="mask-line-inner">2,687 CC</span></span>
+              <span class="mask-line"><span class="mask-line-inner">Air-Cooled</span></span>
+              <span class="mask-line"><span class="mask-line-inner">Flat-Six.</span></span>
+            </h2>
+          </div>
+          <p class="engineering-intro" data-reveal="fade">
+            Enlarged to 90 mm bore with low-friction Nikasil-lined cylinders and fed by a six-plunger Bosch mechanical fuel injection pump, the Type 911/83 boxer responds instantaneously without turbocharging or electronics.
+          </p>
+        </div>
+
+        <div class="engineering-visual-grid">
+          <div class="engineering-photo" data-reveal="fade">
+            <img
+              src="assets/images/engine-flat6.jpg"
+              alt="1973 classic Porsche 911 air-cooled flat-six engine bay showing central cooling fan and factory plaques"
+              loading="lazy"
+            />
+            <div class="engineering-photo-overlay">
+              <span>Firing Order // 1–6–2–4–3–5</span>
+              <span>11-Blade Axial Fan // Dry-Sump Lubrication</span>
+            </div>
+          </div>
+
+          <div class="engineering-notes-panel" data-reveal="fade">
+            <div class="engineering-note-row">
+              <h3>Nikasil Cylinder Bores</h3>
+              <p>Nickel-silicon carbide plated aluminum cylinders reduced piston friction and improved heat dissipation under sustained Group 4 racing loads.</p>
+            </div>
+            <div class="engineering-note-row">
+              <h3>Bosch Mechanical Fuel Injection</h3>
+              <p>Six individual intake stacks governed by a mechanical space-cam pump delivered crisp throttle response up to 7,300 rpm.</p>
+            </div>
+            <div class="engineering-note-row">
+              <h3>Period DIN vs. SAE Conventions</h3>
+              <p>Factory European specification is 210 PS DIN (154 kW / 207 mechanical hp) at 6,300 rpm; period US literature quoted ~230 hp gross SAE.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="engineering-counters">
+          <div class="counter-cell">
+            <div>
+              <span class="counter-val" data-counter="2687">2,687</span>
+              <span class="counter-unit">CC</span>
+            </div>
+            <span class="counter-label">Engine Displacement</span>
+            <span class="counter-sub">90.0 × 70.4 mm · 8.5:1 Compression</span>
+          </div>
+
+          <div class="counter-cell">
+            <div>
+              <span class="counter-val" data-counter="210">210</span>
+              <span class="counter-unit">PS DIN</span>
+            </div>
+            <span class="counter-label">Output @ 6,300 RPM</span>
+            <span class="counter-sub">154 kW / ~207 bhp (SAE Gross ~230 hp)</span>
+          </div>
+
+          <div class="counter-cell">
+            <div>
+              <span class="counter-val" data-counter="255">255</span>
+              <span class="counter-unit">NM</span>
+            </div>
+            <span class="counter-label">Peak Torque @ 5,100 RPM</span>
+            <span class="counter-sub">188 lb-ft DIN · Naturally Aspirated</span>
+          </div>
+
+          <div class="counter-cell">
+            <div>
+              <span class="counter-val" data-counter="245">245</span>
+              <span class="counter-unit">KM/H</span>
+            </div>
+            <span class="counter-label">Maximum Velocity</span>
+            <span class="counter-sub">152 mph · 0–100 km/h in 5.8 s (5.5 s Sport)</span>
+          </div>
+        </div>
+
+        <div class="engineering-spec-table" data-reveal="fade">
+          <div class="eng-row">
+            <span class="eng-row-k">Cylinder Configuration</span>
+            <span class="eng-row-v">Horizontally Opposed 6-Cylinder (Boxer)</span>
+          </div>
+          <div class="eng-row">
+            <span class="eng-row-k">Transmission</span>
+            <span class="eng-row-v">Type 915 5-Speed Manual Transaxle</span>
+          </div>
+          <div class="eng-row">
+            <span class="eng-row-k">Unladen Weight (M471 / M472)</span>
+            <span class="eng-row-v">~960–975 kg Sport / ~1,075 kg Touring</span>
+          </div>
+          <div class="eng-row">
+            <span class="eng-row-k">Acceleration (0–100 km/h)</span>
+            <span class="eng-row-v">5.8 s (Touring) · ~5.5–5.6 s (Sport)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         6. IMMERSIVE GALLERY — EXHIBITION PLATES
+         ==================================================================== -->
+    <section id="gallery" class="gallery" aria-label="Photography Exhibition">
+      <div class="container">
+        <div class="gallery-header">
+          <div>
+            <span class="eyebrow">Chapter 06 // Photographic Exhibition</span>
+            <h2 class="gallery-title" data-reveal="mask">
+              <span class="mask-line"><span class="mask-line-inner">Archive Plates.</span></span>
+            </h2>
+          </div>
+          <span class="gallery-count">08 Curated Perspectives · Click Any Plate To Expand</span>
+        </div>
+
+        <div id="gallery-grid" class="gallery-asymmetric"></div>
+      </div>
+    </section>
+
+    <!-- Full-Screen Lightbox Viewer -->
+    <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Full-screen photograph viewer">
+      <div class="lightbox-top">
+        <span id="lightbox-counter">01 / 08</span>
+        <span id="lightbox-tag">01 / ARCHIVE</span>
+        <button type="button" id="lightbox-close" class="lightbox-close">Close [ESC]</button>
+      </div>
+
+      <div class="lightbox-stage">
+        <button type="button" id="lightbox-prev" class="lightbox-nav" aria-label="Previous photograph">←</button>
+        <figure class="lightbox-figure">
+          <img id="lightbox-img" src="" alt="" />
+        </figure>
+        <button type="button" id="lightbox-next" class="lightbox-nav" aria-label="Next photograph">→</button>
+      </div>
+
+      <div class="lightbox-bottom">
+        <h3 id="lightbox-title" class="lightbox-caption-title"></h3>
+        <p id="lightbox-desc" class="lightbox-caption-desc"></p>
+      </div>
+    </div>
+
+    <!-- ====================================================================
+         7. INTERACTIVE SPECIFICATIONS — TECHNICAL DASHBOARD
+         ==================================================================== -->
+    <section id="specifications" class="specs-dashboard" aria-label="Technical Specifications Dashboard">
+      <div class="container">
+        <div class="specs-top">
+          <div>
+            <span class="eyebrow">Chapter 07 // Factory Dossier</span>
+            <h2 class="specs-title" data-reveal="mask">
+              <span class="mask-line"><span class="mask-line-inner">Technical Telemetry.</span></span>
+            </h2>
+          </div>
+
+          <div class="variant-switch" role="group" aria-label="Select factory specification trim">
+            <button type="button" class="variant-btn is-active" data-variant="sport" aria-pressed="true">
+              M471 Sport (~960 kg)
+            </button>
+            <button type="button" class="variant-btn" data-variant="touring" aria-pressed="false">
+              M472 Touring (~1,075 kg)
+            </button>
+          </div>
+        </div>
+
+        <div class="specs-console">
+          <div class="specs-sidebar" role="tablist" aria-label="Specification categories">
+            <button type="button" class="specs-cat-btn is-active" data-spec-cat="engine" role="tab" aria-selected="true">
+              <span>01 Engine</span><span>911/83</span>
+            </button>
+            <button type="button" class="specs-cat-btn" data-spec-cat="power" role="tab" aria-selected="false">
+              <span>02 Power</span><span>210 PS</span>
+            </button>
+            <button type="button" class="specs-cat-btn" data-spec-cat="transmission" role="tab" aria-selected="false">
+              <span>03 Transmission</span><span>Type 915</span>
+            </button>
+            <button type="button" class="specs-cat-btn" data-spec-cat="weight" role="tab" aria-selected="false">
+              <span>04 Weight</span><span>M471/472</span>
+            </button>
+            <button type="button" class="specs-cat-btn" data-spec-cat="performance" role="tab" aria-selected="false">
+              <span>05 Performance</span><span>245 km/h</span>
+            </button>
+            <button type="button" class="specs-cat-btn" data-spec-cat="dimensions" role="tab" aria-selected="false">
+              <span>06 Dimensions</span><span>F-Body</span>
+            </button>
+          </div>
+
+          <div class="specs-panel" role="tabpanel" aria-live="polite">
+            <div class="specs-panel-head">
+              <h3 id="spec-panel-title">Engine Architecture</h3>
+              <span id="spec-panel-code" class="specs-panel-code">UNIT // TYPE 911/83</span>
+            </div>
+
+            <div id="spec-panel-rows" class="specs-rows"></div>
+            <div id="spec-panel-bars" class="specs-bars"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         8. FINAL EXPERIENCE — TIMELESS BY DESIGN
+         ==================================================================== -->
+    <section id="finale" class="finale" aria-label="Closing Film Frame">
+      <div class="finale-bg">
+        <img
+          src="assets/images/rs-closing-rear.jpg"
+          alt="Dramatic rear view of a 1973 Porsche 911 Carrera RS 2.7 silhouetted in dark studio mist"
+          loading="lazy"
+        />
+      </div>
+
+      <div class="finale-content">
+        <span class="eyebrow">Chapter 08 // End Frame</span>
+        <h2 class="finale-headline" data-reveal="mask">
+          <span class="mask-line"><span class="mask-line-inner">Timeless</span></span>
+          <span class="mask-line"><span class="mask-line-inner">By Design.</span></span>
+        </h2>
+        <p class="finale-sub" data-reveal="fade">
+          Some machines are built to move.<br />
+          Others are built to be remembered.
+        </p>
+        <button type="button" id="replay-experience-btn" class="replay-btn" data-cursor="REPLAY">
+          <span>↑</span>
+          <span>Replay The Film</span>
+        </button>
+      </div>
+
+      <footer class="finale-footer">
+        <span>911 — An Icon in Motion · Independent Creative Portfolio Concept</span>
+        <span>Not an official Porsche website · No endorsement or affiliation implied</span>
+      </footer>
+    </section>
+  </main>
+
+  <!-- Local Vendored GSAP + ScrollTrigger (Zero External Runtime Dependency) -->
+  <script src="vendor/gsap.min.js"></script>
+  <script src="vendor/ScrollTrigger.min.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
